@@ -95,3 +95,13 @@ li { margin-bottom: .4rem; }
 @media (prefers-reduced-motion: no-preference) {
   .shots { scroll-behavior: smooth; }
 }
+
+/* Policy extras: contents list and contact block */
+.policy .toc { border: 1px solid var(--line); border-radius: 12px; padding: 1.25rem 1.5rem; margin: 2rem 0 1rem; }
+.policy .toc ol { margin: 0; padding-left: 1.25rem; color: var(--faint); columns: 2; column-gap: 2rem; }
+.policy .toc li { margin: 0 0 .35rem; break-inside: avoid; }
+.policy .toc a { color: var(--muted); text-decoration: none; }
+.policy .toc a:hover { color: var(--brass); }
+.policy h2 { scroll-margin-top: 1.5rem; }
+.policy address { font-style: normal; color: var(--ink); line-height: 1.7; }
+@media (max-width: 560px) { .policy .toc ol { columns: 1; } }
