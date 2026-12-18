@@ -1,29 +1,60 @@
-<!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>WebGl</title>
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="./public/index.css">
-        <script src="./public/gl-matrix-min.js" defer></script>
-        <script src="./public/index.js" defer></script>
-    </head>
-    <body>
-        <!--[if lt IE 7]>
-            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your experience.</p>
-        <![endif]-->
-        <canvas></canvas>
-        <script>
-            const _c=document.getElementsByTagName('canvas')[0];
-            _c.width=window.innerWidth;
-            _c.height=window.innerHeight;
-        </script>
-        <script src="" async defer></script>
-    </body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anuj Shrestha</title>
+<meta name="description" content="Apps and experiments by Anuj Shrestha, including Barber ASMR.">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Raleway:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="wrap site-head">
+  <a class="name" href="/">Anuj Shrestha</a>
+  <nav aria-label="Site">
+    <a href="/barber/">Barber ASMR</a>
+    <a href="mailto:anujstha.dev@gmail.com">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="intro prose">
+    <h1>Anuj Shrestha</h1>
+    <p class="lede">I make apps and small experiments, mostly about sound and graphics.</p>
+  </section>
+
+  <section class="prose" aria-labelledby="apps">
+    <h2 id="apps">Apps</h2>
+    <a class="app-row" href="/barber/">
+      <img src="/barber/img/icon-192.png" alt="" width="72" height="72">
+      <div>
+        <h3>Barber ASMR</h3>
+        <p>A haircut you listen to. The barber works all around your head in 3D sound, on headphones. Coming soon to Google Play.</p>
+      </div>
+    </a>
+  </section>
+
+  <section class="prose" aria-labelledby="experiments">
+    <h2 id="experiments">Experiments</h2>
+    <ul class="plain-list">
+      <li><a href="/webgl/">WebGL shader</a> <span class="small">A shader running in the browser, written from scratch.</span></li>
+    </ul>
+  </section>
+
+  <section class="prose" aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <p>Email <a href="mailto:anujstha.dev@gmail.com">anujstha.dev@gmail.com</a> or find me on <a href="https://github.com/AnujStha">GitHub</a>.</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Anuj Shrestha</span>
+    <a href="/barber/privacy.html">Barber ASMR privacy policy</a>
+  </div>
+</footer>
+</body>
 </html>

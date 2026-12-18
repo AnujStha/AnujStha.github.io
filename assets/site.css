@@ -1,0 +1,97 @@
+/* shresthaanuj.com.np: one quiet stylesheet for every page.
+   Colours and type follow the Barber ASMR design system: near-black, cream ink, one brass accent,
+   Lora for headings, Raleway for text. No shadows, gradients or glow. */
+:root {
+  --void: #010102;
+  --surface: #0b0c10;
+  --line: #262932;
+  --line-strong: #3a3e4a;
+  --ink: #e9ecf2;
+  --muted: #9ca1ad;
+  --faint: #7a7f8c;
+  --brass: #d4b489;
+  --measure: 38rem;
+  --wide: 64rem;
+}
+* { box-sizing: border-box; }
+html { background: var(--void); }
+body {
+  margin: 0; background: var(--void); color: var(--ink);
+  font: 400 17px/1.65 Raleway, system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--brass); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 1.5px solid var(--brass); outline-offset: 3px; border-radius: 2px; }
+::selection { background: var(--brass); color: var(--void); }
+
+/* Layout */
+.wrap { max-width: var(--wide); margin: 0 auto; padding: 0 20px; }
+.prose { max-width: var(--measure); }
+.site-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-block: 1.75rem; }
+.site-head .name { font: 500 1.05rem/1 Lora, Georgia, serif; color: var(--ink); text-decoration: none; }
+.site-head nav { display: flex; gap: 1.25rem; font-size: .95rem; }
+.site-head nav a { color: var(--muted); text-decoration: none; }
+.site-head nav a:hover, .site-head nav a[aria-current="page"] { color: var(--ink); }
+main { padding-bottom: 5rem; }
+.site-foot { border-top: 1px solid var(--line); padding: 1.75rem 0 3rem; color: var(--faint); font-size: .9rem; }
+.site-foot .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; }
+.site-foot a { color: var(--muted); }
+
+/* Type */
+h1 { font: 400 clamp(2.4rem, 6vw, 3.6rem)/1.1 Lora, Georgia, serif; margin: 0 0 1rem; letter-spacing: -.01em; }
+h2 { font: 500 1.35rem/1.3 Lora, Georgia, serif; margin: 3rem 0 .75rem; }
+h3 { font: 500 1.05rem/1.35 Lora, Georgia, serif; margin: 0 0 .4rem; }
+p { margin: 0 0 1rem; color: var(--muted); }
+.lede { font: italic 400 clamp(1.2rem, 2.6vw, 1.45rem)/1.5 Lora, Georgia, serif; color: var(--ink); }
+strong { color: var(--ink); font-weight: 500; }
+ul { padding-left: 1.1rem; margin: 0 0 1rem; color: var(--muted); }
+li { margin-bottom: .4rem; }
+.small { font-size: .9rem; color: var(--faint); }
+
+/* Home */
+.intro { padding: 5rem 0 3rem; }
+.app-row {
+  display: grid; grid-template-columns: 72px 1fr; gap: 1.25rem; align-items: center;
+  padding: 1.5rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  text-decoration: none; color: inherit;
+}
+.app-row img { width: 72px; height: 72px; border-radius: 16px; border: 1px solid var(--line-strong); }
+.app-row h3 { font-size: 1.3rem; margin: 0; color: var(--ink); }
+.app-row p { margin: .2rem 0 0; }
+.app-row:hover h3 { color: var(--brass); }
+.plain-list { list-style: none; padding: 0; }
+.plain-list li { padding: .65rem 0; border-bottom: 1px solid var(--line); margin: 0; }
+
+/* App page */
+.hero { padding: 4rem 0 2.5rem; display: grid; gap: 2rem; }
+.hero .mark { width: 120px; height: auto; }
+.status { display: inline-block; border: 1px solid var(--line-strong); border-radius: 999px; padding: .45rem 1rem; color: var(--ink); font-size: .95rem; margin-right: 1rem; }
+.hero-links { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 0; }
+.shots {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(170px, calc((100% - 5rem) / 5)); gap: 1.25rem;
+  overflow-x: auto; scroll-snap-type: x mandatory; padding: 1rem 0 1.5rem; margin: 0;
+  scrollbar-color: var(--line-strong) transparent;
+}
+.shots figure { margin: 0; scroll-snap-align: start; }
+.shots img { width: 100%; height: auto; border-radius: 18px; }
+.shots figcaption { margin-top: .75rem; color: var(--muted); font-size: .92rem; line-height: 1.45; }
+.shots figcaption strong { display: block; font: 500 1rem/1.3 Lora, Georgia, serif; margin-bottom: .15rem; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 2rem 2.5rem; margin-top: 1rem; }
+.features ul { margin: 0; }
+.note { border-left: 1px solid var(--brass); padding-left: 1rem; margin: 2.5rem 0 0; }
+
+/* Policy */
+.policy { padding-top: 3rem; }
+.policy h1 { font-size: clamp(2rem, 5vw, 2.6rem); }
+.policy .date { color: var(--faint); font-size: .9rem; margin-bottom: 2.5rem; }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .intro, .hero { padding-top: 2.5rem; }
+  .site-head { padding-block: 1.25rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shots { scroll-behavior: smooth; }
+}
